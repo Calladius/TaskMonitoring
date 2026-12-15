@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+accounts.json
+*.db-wal
+*.db-shm
+*.backup.db
+.idea/
+.vscode/
